@@ -3,7 +3,7 @@
 
 # 🚀 Tính năng nổi bật
 ## 👤 Dành cho Khách hàng (Customer)
-- Tài khoản: Đăng ký, Đăng nhập, Quăng xuất, Quên mật khẩu.
+- Tài khoản: Đăng ký, Đăng nhập, Đăng xuất, Quên mật khẩu.
 - Hồ sơ cá nhân: Cập nhật thông tin cá nhân (khachhang/thongtin.php).
 ### Tìm kiếm & Đặt vé:
 - Tìm kiếm chuyến bay theo điểm đi, điểm đến và thời gian (khachhang/timkiem.php).
